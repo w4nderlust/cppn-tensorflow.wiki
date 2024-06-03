@@ -1,7 +1,8 @@
-Wish cppn-tensorflow authors do this.
-Have too much depression (due to how little it seems anyone else wants to exist.)
+Wish cppn-tensorflow authors do this (seems possible since https://github.com/w4nderlust/cppn-tensorflow/blob/master/README.md talks about artificial CNS uses to do interpolation of 2 input videos to produce new ones.)
 
-Have computers do most of central nervous system, such as thalamus, auditory cortex, visual cortices, homunculus Parse inputs of 1024*1280@60fps (2.6gbps), output text at a few kbps, reproduce originals from text (with small losses.)
+Have too much depression to do this (due to how little it seems anyone else wants to exist.)
+
+This: Have computers do most of central nervous system, such as thalamus, auditory cortex, visual cortices, homunculus Parse inputs of 1024*1280@60fps (2.6gbps), output text at a few kbps, reproduce originals from text (with small losses.)
 
 Allows all uses.
 
