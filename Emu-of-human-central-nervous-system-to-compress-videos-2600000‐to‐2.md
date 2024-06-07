@@ -1,10 +1,10 @@
-Wish cppn-tensorflow authors do this (seems possible since https://github.com/w4nderlust/cppn-tensorflow/blob/master/README.md talks about artificial CNS uses to do interpolation of 2 input videos to produce new ones.)
+Wish cppn-tensorflow authors finish this (seems possible since https://github.com/w4nderlust/cppn-tensorflow/blob/master/README.md talks about artificial CNS uses to do interpolation of 2 input videos to produce new ones.)
 
 Have too much depression to do this (due to how little it seems anyone else wants to exist.)
 
 This: Have computers do most of central nervous system, such as thalamus, auditory cortex, visual cortices, homunculus Parse inputs of 1024*1280@60fps (2.6gbps), output text at a few kbps, reproduce originals from text (with small losses.)
 
-Allows all uses.
+Allows all uses (licenses "Creative Commons").
 
 For the most new sources, use programs such as [iSH](https://apps.apple.com/us/app/ish-shell/id1436902243) (for iOS) or [Termux](https://play.google.com/store/apps/details?id=com.termux) (for Android OS) to run this:
 
@@ -39,3 +39,4 @@ You could input such as [Fanuc's videos of somewhat-autonomous robots](https://y
 How to process this more fast: [Howto: process devices (phones, laptops, desktops) more fast, lag less](https://swudususuwu.substack.com/p/howto-run-devices-phones-laptops)
 
 Previous posts of artificial CNS series: [Program general purpose robots as autonomous tools through calculus. Possible to produce general purpose robos as autonomous tools, + close-to-human consciousness](https://swudususuwu.substack.com/p/program-general-purpose-robots-autonomous) [Albatross performs lots of neural processes per neural volume versus humans, howto base artificial neural networks off of albatross](https://swudususuwu.substack.com/p/albatross-performs-lots-of-neural) [Destructive (unreversible) upload of human's consciousness](https://swudususuwu.substack.com/p/destructive-unreversible-upload-of) [Virus analysis tools should use functional analysis + sandboxes + artificial CNS (central nervous systems](https://swudususuwu.substack.com/p/howto-produce-better-virus-scanners)
+Is all non-commercial, FLOSS (Creative Commons)
